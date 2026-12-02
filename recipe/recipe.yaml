@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: unstructured
-  version: "0.27.38"
+  version: "0.27.39"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/unstructured-${{ version }}.tar.gz
-  sha256: 63a24d1963e63b0ff3ba61f5ff4b0d812d4eb320e9507388a586f55ab6474030
+  sha256: 9bc9d13a7000fe0726ff1a7550e931f2b3b0049fe1566b4b279d3da13960a8be
 
 build:
   number: 0
